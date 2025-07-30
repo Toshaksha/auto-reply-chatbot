@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Python env files
+*.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyCharm specific
+*.iml
+*.ipr
+*.iws
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# API keys or secrets
+*.key
+*.pem
+*.json
