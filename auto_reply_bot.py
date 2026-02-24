@@ -4,7 +4,7 @@ import pyperclip
 from openai import OpenAI
 
 # Initialize OpenAI client (insert your API key here)
-client = OpenAI(api_key="your-api-key")
+client = OpenAI(api_key="AIzaSyDrCgDjnLZS7pOVdFwnX1sp0sUhNWetCZ8")
 
 
 # Function: Check if the last message is from a specific sender
